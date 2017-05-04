@@ -15,8 +15,40 @@ Suppose we have these four feature toggles:
 * Feature: `crash_lists`
 * Feature: `jenkins_autograding`
 
-And suppose we only have three feature levels defined so far:
+These features are specified (already) in the `config/app.yml`
 
-* one with no feature toggles selected
-* a second one that only has `anacapa_repos` selected
-* a third one that has both `anacapa_repos` and `groups selected 
+Something link this (perhaps?  TODO: check this...)
+
+```yml
+features: 
+   - anacapa_repos
+   - groups
+   - crash_lists
+   - jenkins_autograding
+```
+
+Suppose we only have three feature levels defined so far:
+
+* `fl00_baseline`: one with no feature toggles selected
+* `fl01_anacapa_repos_only`: a second one that only has `anacapa_repos` selected
+* `fl02_anacapa_repos_and_groups`: a third one that has both `anacapa_repos` and `groups` selected 
+
+Then features.yml can refer to the
+
+```yml
+
+feature_levels:
+   fl00_baseline: 
+      desc: "Basic functionality"
+      features: []
+   fl01_anacapa_repos_only: 
+      desc: "Tracks, lists repos by naming conventions"
+      features:
+         - anacapa_repos
+   fl02_anacapa_repos_and_groups:
+      desc: "Naming conventions and groups"
+      - anacapa_repos
+      - groups
+
+
+```

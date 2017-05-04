@@ -47,8 +47,12 @@ feature_levels:
          - anacapa_repos
    fl02_anacapa_repos_and_groups:
       desc: "Naming conventions and groups"
-      - anacapa_repos
-      - groups
-
+      features:
+         - anacapa_repos
+         - groups
 
 ```
+
+We should add a UI page that allows admin users of the Rails App to choose from among the feature levels.
+
+It may be a drop down, or a radio button list, as the implementer sees fit.   The `desc` field may be used to help the user understand, either as a tool tip, or a separate column, or whatever works.

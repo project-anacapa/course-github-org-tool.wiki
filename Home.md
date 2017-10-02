@@ -24,5 +24,10 @@ These are some technologies/systems that you will need to be familiar with to co
 * Jenkins (the open source Continuous Integration system that is the "back end" of the new autograder) 
 * Groovy (a scripting language used by, among other things, Jenkins, for writing scripts.)
 
-# Servers
+# Legacy Servers
+
+* https://submit.cs.ucsb.edu is the main web server for the legacy submit system.
+* `csil-submit1.cs.ucsb.edu`, `csil-submit2.cs.ucsb.edu` are the worker systems used by the legacy submit.cs system.
+
+# New Servers
 

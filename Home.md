@@ -11,8 +11,13 @@ Welcome to the course-github-org-tool wiki!
    a tool that allows students to sign up for a course.   It is also the webapp that processes
    github webhooks that inform anacapa grader about events in the workflow.
 
-* We also have a github repo <https://github.com/project-anacapa/anacapa-jenkins-lib> 
-   that contains the code for the Jenkins scripts (written in Groovy)
+* We also have two other important github repos
+
+   *  <https://github.com/project-anacapa/anacapa-jenkins-lib> 
+      that contains the code for the Jenkins scripts (written in Groovy)
+   *  <https://github.com/project-anacapa/anacapa-jenkins-api> that contains code for a Ruby gem
+      that is required by the Ruby code in course-github-org-tool 
+
 
 # Technologies
 

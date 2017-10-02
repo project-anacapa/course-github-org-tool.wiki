@@ -12,4 +12,17 @@ Welcome to the course-github-org-tool wiki!
    github webhooks that inform anacapa grader about events in the workflow.
 
 * We also have a github repo <https://github.com/project-anacapa/anacapa-jenkins-lib> 
-   that contains the code for the Jenkins scripts. 
+   that contains the code for the Jenkins scripts (written in Groovy)
+
+# Technologies
+
+These are some technologies/systems that you will need to be familiar with to contribute to Anacapa Grader:
+
+* legacy submit.cs (in order to understand what functionality we are trying to replace)
+* Ruby on Rails (since the course-github-org-tool is a Rails application)
+* the Github API (since the course-github-org-tool works with that API to communicate with Github)
+* Jenkins (the open source Continuous Integration system that is the "back end" of the new autograder) 
+* Groovy (a scripting language used by, among other things, Jenkins, for writing scripts.)
+
+# Servers
+

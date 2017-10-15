@@ -1,6 +1,8 @@
 # Setting up Local Development Enviornment with Docker
  1. Install docker on your machine
     - https://docs.docker.com/engine/installation/
+    - If you are on linux, you must also install `docker-compose` separately. Follow the instructions here:
+       https://docs.docker.com/compose/install/#install-compose
  2. Clone the course-github-org-tool
 ```sh
 git clone git@github.com:project-anacapa/course-github-org-tool.git
